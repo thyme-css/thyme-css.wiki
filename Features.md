@@ -1,5 +1,3 @@
-# Features
-
 - Responsive
 - Pseudo selectors
 - Composable
